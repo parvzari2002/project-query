@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "email_verified_at":null,
+    "age": "28",
+    "city": "New York",
+    "created_at": "2025-10-01T10:00:00Z",
+    "updated_at": "2025-10-01T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+     "email_verified_at":null,
+    "age": "32",
+    "city": "Los Angeles",
+    "created_at": "2025-10-01T10:05:00Z",
+    "updated_at": "2025-10-01T10:05:00Z"
+  }
+]
